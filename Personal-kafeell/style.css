@@ -1,0 +1,25 @@
+/* Styling used by the Bootstrap personal profile tutorial project. */
+body { font-family: Arial, Helvetica, sans-serif; }
+.section1 { background-color: transparent; }
+.profile-picture { width: 300px; height: 300px; object-fit: cover; }
+.section2 .container-fluid { background-size: cover; background-position: top center; background-repeat: no-repeat; min-height: 500px; color: white; }
+.description-box { background-color: rgba(0, 0, 0, .62); padding: 18px; }
+.social-icons img { width: 32px; height: 32px; object-fit: contain; }
+.section3, .section4, .section5, .p-10 { padding: 10px; }
+.achievement-background { background-size: cover; background-position: center; background-repeat: no-repeat; padding: 10px; }
+.card-translucent { background-color: rgba(255, 255, 255, .84); }
+.achievement-image { height: 180px; width: 100%; object-fit: cover; }
+.university-list { height: 200px; overflow-y: auto; }
+.university-details { height: 400px; overflow-y: auto; position: relative; }
+.university-image { width: 100%; max-width: 360px; height: 180px; object-fit: cover; display: block; margin-bottom: 12px; }
+.btn-solid.theme-primary { display: inline-block; color: white; background-color: #0d6efd; text-decoration: none; padding: 6px 12px; border-radius: 6px; margin-bottom: 16px; }
+.footer { background-color: #212529; padding: 16px; }
+.fg-white { color: white; }
+@media (max-width: 767px) {
+  .profile-picture { width: 220px; height: 220px; }
+  .section2 .container-fluid { padding: 18px; }
+  .skill-image { width: 100% !important; height: auto !important; margin-bottom: 12px; }
+  .skill-content { display: block !important; }
+  .skill-content p { padding: 0 !important; }
+  .university-details { margin-top: 12px; }
+}

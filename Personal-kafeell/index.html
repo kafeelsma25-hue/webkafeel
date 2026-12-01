@@ -1,63 +1,173 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal-kafeel</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal-Kafeel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Styling kept close to the five Bootstrap tutorial documents. */
+    .section1 { background-color: transparent; }
+    .section1 .container-fluid { padding: 10px; }
+    .profile-picture { height: 300px; width: 300px; object-fit: cover; }
+    .section2 .container-fluid { background-size: cover; background-position: top center; background-repeat: no-repeat; min-height: 500px; color: white; }
+    .section2 .description-box { background-color: rgba(0, 0, 0, .62); padding: 18px; }
+    .section2 .social-icons a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: rgba(0, 0, 0, .62);
+      color: #ffffff;
+      text-decoration: none;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .section2 .social-icons a:hover {
+      transform: translateY(-2px);
+      background-color: rgba(13, 110, 253, .85);
+      color: #ffffff;
+    }
+    .section2 .social-icons svg { width: 24px; height: 24px; }
+    .section3 { padding: 10px; }
+    .p-10 { padding: 10px; }
+    .section4 { padding: 10px; }
+    .section4 .achievement-background { background-image: url('assets/depok-landscape.webp'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 10px; }
+    .card-translucent { background-color: rgba(255,255,255,.84); }
+    .achievement-image { height: 180px; width: 100%; object-fit: cover; }
+    .section5 { padding: 10px; }
+    .university-list { height: 200px; overflow-y: auto; }
+    .university-details { height: 400px; overflow-y: auto; position: relative; }
+    .university-image { width: 100%; max-width: 360px; height: 180px; object-fit: cover; display: block; margin-bottom: 12px; }
+    .btn-solid.theme-primary { display: inline-block; color: white; background-color: #0d6efd; text-decoration: none; padding: 6px 12px; border-radius: 6px; margin-bottom: 16px; }
+    .footer { background-color: #212529; padding: 16px; }
+    .fg-white { color: white; }
+    @media (max-width: 767px) {
+      .profile-picture { height: 220px; width: 220px; }
+      .section2 .container-fluid { padding: 18px; }
+      .skill-image { width: 100% !important; height: auto !important; margin-bottom: 12px; }
+      .skill-content { display: block !important; }
+      .skill-content p { padding: 0 !important; }
+      .university-details { margin-top: 12px; }
+    }
+  </style>
 </head>
 <body>
-
-  <div class="section1">
-    <div class="container-fluid p-3">
-      <div class="row">
+  <!-- SECTION 1: Profile. This follows Bootstrap 1: container-fluid, row, col-3, rounded-circle, 300px image. -->
+  <section class="section1">
+    <div class="container-fluid">
+      <div class="row align-items-center">
         <div class="col-3 d-flex justify-content-center">
-          <img src="/Personal-NamaKamu/foto-profil.jpg" alt="Profile Picture" class="img-fluid rounded-circle object-fit-cover" style="width: 300px; height: 300px;">
+          <img src="assets/k.png" class="img-fluid rounded-circle profile-picture" alt="Mohammed Kafeelrusli Wiriaatmadja">
         </div>
-        <div class="col">
-          <h1>Mohammed Kafeelrusli wiriaatmadja</h1>
-          <p style="text-align: justify;">
-            Mohammed kafeelrusli wiriaatmadja hobi saya Sejak lama saya memiliki ketertarikan di bidang komputer dan teknologi, 
-            serta dunia otomotif khususnya sepeda motor. 
-            Di luar aktivitas utama, saya gemar berolahraga Muay Thai dan berenang untuk menjaga kebugaran. 
-            Senang bisa berkenalan dengan Anda semua
-          </p>
-          <p style="text-align: justify;">
-            Sekarang ini, keseharian saya lagi banyak diisi sama kegiatan belajar coding dan eksplor hal-hal baru. 
-            Ke depannya, aku punya target buat bikin proyek digital yang berguna, 
-            atau bahkan ngegabungin minatku di teknologi sama dunia otomotif. 
-            Di sela-sela waktu belajar dan coding, aku tetep rutin latihan Muay Thai atau berenang 
-            biar pikiran tetep segar dan badan tetep fit.                                                                                                                                                                                                                           Saya juga menyukai temen saya bernama faustin
-          </p>
-  </div>
-
-  <div class="section2">
-    <div class="container-fluid text-center d-flex flex-column justify-content-center" 
-         style="background-image: url('/Personal-kafeel/indonesia2.jpg'); 
-                background-size: cover; 
-                background-position: top center; 
-                background-repeat: no-repeat; 
-                min-height: 500px; 
-                color: blue(255, 255, 257);">
-      
-      <div class="p-4 rounded" style="background-color: rgba(210, 90, 90, 0.5);">
-        <h1>Find Me Here</h1>
-        <p class="fw-bold">Indonesia, Depok</p>
-        <p>
-          Indonesia is the largest archipelagic country in the world, consisting of thousands of beautiful islands. 
-          It is famous for its rich cultural diversity, traditional arts, and delicious local cuisines. 
-          Jakarta, the bustling capital city, serves as the economic and cultural hub of the nation. 
-          The city offers a unique blend of modern skyscrapers and historic landmarks that reflect its vibrant history. 
-          Living here provides endless opportunities to connect with friendly people from many different backgrounds.
-        </p>
+        <div class="col-9">
+          <h1>Mohammed Kafeelrusli Wiriaatmadja</h1>
+          <p style="text-align: justify;">Saya adalah pribadi yang memiliki rasa ingin tahu tinggi, tekad kuat, dan menyukai tantangan fisik maupun kreativitas teknis. Daripada sekadar melihat cara kerja sesuatu dari luar, saya lebih suka mendalami detailnya baik itu saat melatih batas ketahanan fisik di dalam air maupun memahami mekanika di balik mesin motor modifikasi. Saya sangat menjunjung tinggi kedisiplinan, pengembangan diri yang berkelanjutan, serta kepuasan saat berhasil mewujudkan sebuah ide menjadi karya nyata.</p>
+          <p style="text-align: justify;">Dalam setiap hal yang saya tekuni, saya selalu menyeimbangkan pola pikir analitis dengan etos kerja yang kuat. Latar belakang saya sebagai siswa di SMA Pribadi Depok telah membentuk saya menjadi pribadi yang menghargai pembelajaran terstruktur, kerja sama tim, dan jiwa kepemimpinan. Ke depannya, saya memiliki motivasi besar untuk berkontribusi bagi masyarakat dan berprestasi secara akademik, dengan tujuan menyalurkan energi serta kedisiplinan saya ke jenjang pendidikan tinggi yang bergengsi.</p>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <div class="d-flex justify-content-center gap-3 mt-3">
-        <a href="https://instagram.com/kafeelwrya" target="_blank">
-          <img src="/Personal-siswa/instagram.png" alt="Instagram" style="width: 32px; height: 32px;">
+  <!-- SECTION 2: Address and social links. Background image, centered column layout, translucent black text box. -->
+  <section class="section2">
+    <div class="container-fluid text-center d-flex flex-column justify-content-center" style="background-image: url('assets/Indonesia.webp');">
+      <div class="description-box mx-auto">
+        <h1>Find Me Here</h1>
+        <p>Country: Indonesia | City: Kota Depok</p>
+        <p>Depok adalah kota yang dinamis dan berkembang pesat di Provinsi Jawa Barat, Indonesia, yang terletak tepat di perbatasan selatan Jakarta. Dikenal sebagai salah satu pusat pendidikan utama, kota ini menjadi rumah bagi berbagai sekolah dan universitas bergengsi yang menciptakan lingkungan penuh semangat belajar dan inovasi. Meskipun pembangunan perkotaannya sangat pesat, Depok tetap menjaga rasa kebersamaan warganya dan menjadi penghubung strategis antara ibu kota Jakarta dengan kawasan Bogor yang lebih asri.</p>
+      </div>
+      <div class="social-icons d-flex justify-content-center gap-3 mt-3">
+        <a href="https://www.instagram.com/Kafeelwrya/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram: @Kafeelwrya">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
         </a>
-        <a href="https://tiktok.com/manusia random" target="_blank">
-          <img src="/Personal-siswa/tiktok.png" alt="TikTok" style="width: 32px; height: 32px;">
+        <a href="https://www.tiktok.com/@manusiarandom67" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok: @manusia random">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
         </a>
-  </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Bootstrap accordion, three skills, image and paragraph side by side. -->
+  <section class="section3 p-10">
+    <h3 class="text-center">Skills I Have</h3>
+    <div class="accordion" id="accordionSkills">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">Akademik, Disiplin &amp; Kepemimpinan</button></h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionSkills"><div class="accordion-body skill-content d-flex align-items-start"><img src="assets/ch1.png" class="skill-image" alt="Pembelajaran akademik dan kepemimpinan" height="200" width="300" style="object-fit:cover;"><p class="px-5">Saya terbiasa menyeimbangkan pola pikir analitis dengan etos kerja dan kedisiplinan yang tinggi. Lingkungan belajar yang terstruktur di SMA Pribadi Depok melatih saya dalam kerja sama tim, manajemen waktu, dan jiwa kepemimpinan untuk menghadapi target akademik secara konsisten.</p></div></div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Renang Jarak Jauh &amp; Ketahanan Fisik</button></h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionSkills"><div class="accordion-body skill-content d-flex align-items-start"><img src="assets/sw.jpg" class="skill-image" alt="Renang jarak jauh" height="200" width="300" style="object-fit:cover;"><p class="px-5">Saya memiliki kemampuan dalam teknik berenang dan ketahanan fisik jarak jauh melalui latihan yang rutin dan terukur. Menguji batas stamina di dalam air melatih saya untuk tetap fokus, konsisten, dan pantang menyerah saat menghadapi tantangan fisik yang berat.</p></div></div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Mekanika &amp; Modifikasi Sepeda Motor</button></h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionSkills"><div class="accordion-body skill-content d-flex align-items-start"><img src="assets/yamaha-mio-aerox-31196.webp" class="skill-image" alt="Modifikasi sepeda motor" height="200" width="300" style="object-fit:cover;"><p class="px-5">Saya menyukai kreativitas teknis dan memahami mekanika di balik mesin sepeda motor modifikasi. Mulai dari merencanakan konsep, melakukan riset suku cadang, menghitung anggaran, hingga pengerjaan langsung secara teliti untuk meningkatkan tampilan sekaligus performa motor.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Three Bootstrap cards, centered in columns, no card buttons. -->
+  <section class="section4">
+    <h1 class="text-center">Achievements</h1>
+    <div class="achievement-background">
+      <div class="row g-3">
+        <div class="col-md-4 d-flex justify-content-center"><div class="card card-translucent" style="width: 18rem;"><img src="assets/ch1.png" class="card-img-top achievement-image" alt="SMA Pribadi Depok"><div class="card-body"><h5 class="card-title">Perkembangan Akademik &amp; Karakter yang Konsisten di SMA Pribadi Depok</h5><p class="card-text">Berhasil beradaptasi dan berkembang di lingkungan akademik SMA Pribadi Depok yang kompetitif merupakan salah satu pencapaian pribadi yang penting bagi saya. Saya secara konsisten menjaga fokus untuk membangun fondasi pendidikan yang kuat sebagai bekal menghadapi seleksi masuk perguruan tinggi nasional. Pencapaian ini mencerminkan komitmen saya dalam menyeimbangkan standar sekolah yang ketat dengan target pengembangan diri.</p></div></div></div>
+        <div class="col-md-4 d-flex justify-content-center"><div class="card card-translucent" style="width: 18rem;"><img src="assets/sw.jpg" class="card-img-top achievement-image" alt="Renang jarak jauh"><div class="card-body"><h5 class="card-title">Menguasai Teknik &amp; Ketahanan Renang Jarak Jauh</h5><p class="card-text">Melalui latihan yang tekun, saya berhasil mencapai target pribadi dalam meningkatkan stamina, kecepatan, dan teknik berenang secara signifikan. Mengatasi rasa lelah fisik saat sesi latihan berat mengajarkan saya bahwa konsistensi akan selalu mengalahkan bakat jika tidak disertai kerja keras. Mencapai target ketahanan fisik di dalam air ini menjadi bukti nyata dari kegigihan saya.</p></div></div></div>
+        <div class="col-md-4 d-flex justify-content-center"><div class="card card-translucent" style="width: 18rem;"><img src="assets/yamaha-mio-aerox-31196.webp" class="card-img-top achievement-image" alt="Proyek modifikasi motor"><div class="card-body"><h5 class="card-title">Berhasil Menyelesaikan Proyek Modifikasi Motor</h5><p class="card-text">Merencanakan konsep, mencari suku cadang, hingga mengeksekusi modifikasi sepeda motor sendiri menjadi pencapaian kreatif dan teknis yang membanggakan bagi saya. Mengubah tampilan dan performa motor standar membutuhkan perhitungan anggaran yang cermat, riset mekanika, serta pengerjaan langsung yang teliti. Melihat hasil akhir motor tersebut berjalan mulus di jalanan memberikan kepuasan tersendiri atas kemampuan praktis yang saya miliki.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Bootstrap scrollspy/list-group layout, 2 universities, 200px list and 400px details. -->
+  <section class="section5">
+    <h1 class="text-center">University Plans</h1>
+    <div class="row g-3">
+      <div class="col-md-3">
+        <div id="university-list" class="list-group university-list">
+          <a class="list-group-item list-group-item-action" href="#ipdn">IPDN (Institut Pemerintahan Dalam Negeri)</a>
+          <a class="list-group-item list-group-item-action" href="#ui">UI (Universitas Indonesia)</a>
+        </div>
+      </div>
+      <div class="col-md-9">
+        <div data-bs-spy="scroll" data-bs-target="#university-list" data-bs-smooth-scroll="true" tabindex="0" class="university-details">
+          <div id="ipdn">
+            <h4>IPDN (Institut Pemerintahan Dalam Negeri)</h4>
+            <img src="assets/IUI.jpg" class="university-image" alt="Institut Pemerintahan Dalam Negeri">
+            <p><strong>Location:</strong> Jatinangor, Sumedang, Jawa Barat, Indonesia</p>
+            <p>Target utama saya untuk meniti karier yang disiplin dan berorientasi pada pengabdian di pemerintahan Indonesia, di mana ketahanan fisik dan jiwa kepemimpinan saya akan ditempa secara maksimal.</p>
+            <a href="https://ipdn.ac.id/" target="_blank" rel="noopener noreferrer" class="btn-solid theme-primary">Go to the website</a>
+          </div>
+          <hr>
+          <div id="ui">
+            <h4>UI (Universitas Indonesia)</h4>
+            <img src="assets/UI.png" class="university-image" alt="Universitas Indonesia">
+            <p><strong>Location:</strong> Depok, Jawa Barat, Indonesia</p>
+            <p>Terletak tepat di kota kelahiran saya, Depok, UI merupakan simbol keunggulan akademik dan pola pikir kritis terbaik di Indonesia.</p>
+            <a href="https://www.ui.ac.id/" target="_blank" rel="noopener noreferrer" class="btn-solid theme-primary">Go to the website</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><p class="text-center fg-white mb-0">&copy; 2026 Mohammed Kafeelrusli Wiriaatmadja. All Rights Reserved.</p></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Keep the selected university list item in sync with the clicked description.
+    document.querySelectorAll('#university-list a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        document.querySelectorAll('#university-list a').forEach(function(item) { item.classList.remove('active'); });
+        this.classList.add('active');
+      });
+    });
+  </script>
 </body>
 </html>
